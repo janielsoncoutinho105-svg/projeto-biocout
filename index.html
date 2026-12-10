@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#18251b">
+<meta name="description" content="Projeto BIOCOUT — plataforma em desenvolvimento. Biologia, biodiversidade e identidade da Caatinga.">
+<title>Projeto BIOCOUT</title>
+<style>
+:root{--night:#17241b;--green:#263b2b;--leaf:#71804c;--sand:#d8c49a;--gold:#c49a52;--cream:#f1e8d4}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--night);color:var(--cream);font-family:Georgia,"Times New Roman",serif}
+body{min-height:100svh;display:grid;place-items:center;overflow:hidden}
+.scene{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:100svh;padding:30px 18px 38px;background:radial-gradient(ellipse at 50% 75%,rgba(185,143,75,.18),transparent 48%),linear-gradient(180deg,#18251c 0%,#263a2a 52%,#604b30 100%);overflow:hidden}
+.scene:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E")}
+.horizon{position:absolute;bottom:0;left:0;width:100%;height:36%;z-index:-1;opacity:.75}
+.art{width:min(78vw,430px);height:auto;max-height:47vh;filter:drop-shadow(0 12px 20px #080f0b88)}
+.brand{margin-top:-5px;text-align:center;letter-spacing:.13em;text-shadow:0 3px 14px #10180f}
+.brand .project{font:500 clamp(13px,2vw,17px)/1.5 Arial,sans-serif;letter-spacing:.38em;color:var(--sand)}
+.brand h1{font-size:clamp(36px,8vw,66px);font-weight:600;line-height:.98;margin:8px 0 5px;color:#f0e4c9;letter-spacing:.08em}
+.brand .sub{font:500 11px Arial,sans-serif;letter-spacing:.55em;color:#c9b17f}
+.rule{width:74px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:25px auto 18px}
+.status{font:600 11px Arial,sans-serif;letter-spacing:.25em;color:#e2d2ae;text-transform:uppercase}
+.dna{position:absolute;right:clamp(12px,5vw,70px);top:15%;width:70px;height:180px;opacity:.25}
+.cactus{position:absolute;bottom:8%;width:75px;height:145px;opacity:.56}
+.cactus.left{left:clamp(12px,7vw,90px)}.cactus.right{right:clamp(10px,8vw,100px);transform:scale(.78)}
+@media(max-width:520px){.art{width:min(88vw,390px);max-height:43vh}.dna{width:48px;height:135px;right:8px;top:12%;opacity:.18}.cactus{width:55px;height:110px;bottom:7%;opacity:.42}.cactus.left{left:2px}.cactus.right{right:0}.rule{margin:20px auto 15px}}
+</style>
+</head>
+<body>
+<main class="scene">
+<svg class="horizon" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 230 Q180 165 350 225 T700 215 T1080 205 T1440 220 V420 H0Z" fill="#18271c"/><path d="M0 285 Q220 210 430 275 T850 260 T1200 270 T1440 245 V420 H0Z" fill="#263b28"/><path d="M0 345 Q240 285 470 330 T920 315 T1440 320 V420 H0Z" fill="#4c432b"/><g fill="#17291d"><path d="M90 300q-8-60 5-100q-2-38 8-62q8 45 4 70q20-33 35-32q-12 32-32 48q5 42 1 76z"/><path d="M1280 310q-4-70 9-112q-4-40 8-68q8 45 3 77q22-35 38-31q-15 33-39 51l-1 83z"/></g></svg>
+<svg class="dna" viewBox="0 0 90 220" fill="none" aria-hidden="true"><path d="M18 5C82 45 8 82 72 112S8 178 72 215M72 5C8 45 82 82 18 112S82 178 18 215" stroke="#d8c49a" stroke-width="3"/><g stroke="#d8c49a" stroke-width="1.8"><path d="M23 20h44M16 45h58M15 72h60M24 98h42M23 125h44M15 151h60M16 178h58M23 201h44"/></g></svg>
+<svg class="cactus left" viewBox="0 0 90 180" fill="none" aria-hidden="true"><path d="M43 174V48q0-20 13-20t13 20v24h-9V49q0-9-4-9t-4 9v125M43 93H29V72q0-8-5-8t-5 8v31h-9V72q0-18 14-18t14 18v30h5" stroke="#a7a36a" stroke-width="8" stroke-linecap="round"/><path d="M44 174h36" stroke="#a7a36a" stroke-width="3"/></svg>
+<svg class="cactus right" viewBox="0 0 90 180" fill="none" aria-hidden="true"><path d="M45 174V35q0-18 13-18t13 18v32h-9V36q0-9-4-9t-4 9v138M45 100H28V77q0-8-5-8t-5 8v27H9V77q0-18 14-18t14 18v23h8" stroke="#b7a66e" stroke-width="8" stroke-linecap="round"/></svg>
+<svg class="art" viewBox="0 0 520 340" role="img" aria-label="Ilustração de uma águia de asas abertas sobre a paisagem da Caatinga"><defs><linearGradient id="feather" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c7a66b"/><stop offset="1" stop-color="#60472d"/></linearGradient><linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ead8ae"/><stop offset="1" stop-color="#9d7947"/></linearGradient></defs><path d="M259 125C210 105 151 64 22 72c37 16 55 33 73 53-37-13-65-12-88-6 49 18 71 42 101 65-34-8-57-5-78 4 54 12 90 38 135 48 28 7 53-4 95-37 42 33 67 44 95 37 45-10 81-36 135-48-21-9-44-12-78-4 30-23 52-47 101-65-23-6-51-7-88 6 18-20 36-37 73-53-129-8-188 33-237 53z" fill="url(#feather)" stroke="#382e20" stroke-width="5" stroke-linejoin="round"/><g fill="#4b3928" opacity=".9"><path d="M42 82l103 50-78-17 98 55-125-46 99 72-119-57 83 76-105-64z"/><path d="M478 82L375 132l78-17-98 55 125-46-99 72 119-57-83 76 105-64z"/></g><g fill="#d9c08e" opacity=".8"><path d="M112 105l108 53-93-28 91 55-116-48z"/><path d="M408 105l-108 53 93-28-91 55 116-48z"/></g><path d="M220 124q40-27 80 0l-10 122q-30 42-60 0z" fill="#493726" stroke="#2b261c" stroke-width="4"/><path d="M232 130q28-35 56 0l-4 68q-24 30-48 0z" fill="url(#body)"/><path d="M228 112q-2-45 32-55 34 10 32 55l-12 42h-40z" fill="#e4d4b0" stroke="#493a28" stroke-width="4"/><path d="M258 84q-20-7-28 7 13 2 22 12M262 84q20-7 28 7-13 2-22 12" fill="#fff0d1"/><circle cx="243" cy="103" r="4" fill="#171a13"/><circle cx="277" cy="103" r="4" fill="#171a13"/><path d="M252 111l8 17 8-17-8-5z" fill="#c38b36" stroke="#6c4a24" stroke-width="2"/><path d="M251 246l-10 29 17-8 2-19M270 246l10 29-17-8-2-19" fill="#c18b38" stroke="#594022" stroke-width="3"/><path d="M232 150q-15 42-6 88M288 150q15 42 6 88" stroke="#d0b17a" stroke-width="5" opacity=".65"/><path d="M260 248v42m-18-1h36" stroke="#b78c4e" stroke-width="4" stroke-linecap="round"/></svg>
+<div class="brand"><div class="project">PROJETO</div><h1>BIOCOUT</h1><div class="sub">BIOLOGIA • CIÊNCIA • CAATINGA</div><div class="rule"></div><div class="status">Plataforma em desenvolvimento</div></div>
+</main>
+</body>
+</html>
